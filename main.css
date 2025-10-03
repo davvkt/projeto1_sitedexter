@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    color: #f1f1f1;
+    font-family: 'Roboto', sans-serif;
+    background-image: url('/images/dextermorgan-fundo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #000;
+    padding: 16px 0;
+    border-bottom: 2px solid #9e0000;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: #9e0000;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 50px;
+}
+
+header nav li {
+    display: inline;
+    margin-left: 16px;
+}
+
+header nav a {
+    color: #9e0000;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: 'Special Elite', cursive;
+}
+
+section {
+    padding: 48px 0;
+}
+
+#about .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+#about img {
+    max-width: 320px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #9e0000;
+}
+
+.about-text {
+    background-color: #1a1a1a;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #9e0000;
+    margin-top: -24px;
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+.about-text h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #f1f1f1;
+    text-align: center;
+}
+
+.about-text p {
+    line-height: 1.5;
+    text-align: center;
+}
+
+
+
+#villains h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 28px;
+    margin-bottom: 32px;
+    color: #9e0000;
+    text-align: center;
+}
+
+.villains-list {
+    display: flex;
+    gap: 32px;
+}
+
+.villain-card {
+    flex: 1;
+    background-color: #1a1a1a;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #9e0000;
+    text-align: center;
+}
+
+.villain-card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.villain-card h3 {
+    font-family: 'Special Elite', cursive;
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #f1f1f1;
+}
+
+.villain-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#contact h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 28px;
+    margin-bottom: 32px;
+    color: #9e0000;
+    text-align: center;
+}
+
+
+.contact-methods {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+
+.contact-methods > div {
+    flex: 1; 
+    background-color: #330000; 
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.contact-methods h3 {
+    font-family: 'Special Elite', cursive;
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: ##9e0000; 
+}
+
+
+form input,
+form textarea,
+form button {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    border: none; 
+}
+
+form textarea {
+    resize: none;
+    height: 100px;
+}
+
+form button {
+    background-color: ##9e0000; 
+    color: #330000; 
+    font-family: 'Special Elite', cursive;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #df8e89;
+}
+
+
+.social-links {
+    list-style: none; 
+}
+
+.social-links li {
+    display: inline;
+    margin-right: 8px;
+}
+
+.social-links img {
+    height: 32px;
+}
+
+.contact-methods p {
+    color: #f1f1f1;
+}
